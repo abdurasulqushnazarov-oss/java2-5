@@ -97,16 +97,31 @@
 
 //9-masala
 
-let company={
-  name:'Samsung',
-  employees[
-    {
-      name:'Jorge',
-      role:'Programmer'
-    },
-    {
-      name:'Behruz',
-      role:'Designer'
-    }
-  ]
-}
+// let company = {
+//   name: "Samsung",
+//   employees: [
+//     {
+//       name: "Jorge",
+//       role: "Programmer",
+//     },
+//     {
+//       name: "Behruz",
+//       role: "Designer",
+//     },
+//   ],
+// };
+// console.log(company.employees[1].role);
+
+//=======================================================================
+
+//10-masala
+
+let user = {
+  name: ["Said"],
+  hobbies: ["watch TV"],
+  address: {
+    city: "Farg'ona",
+  },
+};
+console.log(user.hobbies[0]);
+console.log(user["address"]["city"]);
